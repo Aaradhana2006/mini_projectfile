@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Ordering Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Foodie's Hub</h2>
+    <button >Login</button>
+</header>
+
+<!-- LOGIN SECTION -->to
+<section id="login" class="active">
+    <h2>User Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <br>
+    <button onclick="loginUser()">Login</button>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu">
+    <h2>Food Menu</h2>
+
+    <div class="menu">
+        <div class="item">
+            <img src=Momos.png>
+            <h3>Momos</h3>
+            <p>₹80</p>
+            <button onclick="addToCart(80)">Add to Cart</button>
+        </div>
+<div class="menu">
+        <div class="item">
+            <img src=Manchurian.png>
+            <h3>Manchurian</h3>
+            <p>₹100</p>
+            <button onclick="addToCart(100)">Add to Cart</button>
+        </div>
+<div class="menu">
+        <div class="item">
+            <img src=Sandwich.png>
+            <h3>Sandwich</h3>
+            <p>₹80</p>
+            <button onclick="addToCart(80)">Add to Cart</button>
+        </div>
+<div class="menu">
+        <div class="item">
+            <img src=choclatecake.png>
+            <h3>Choclate Cake</h3>
+            <p>₹350</p>
+            <button onclick="addToCart(350)">Add to Cart</button>
+        </div>
+<div class="menu">
+        <div class="item">
+            <img src=pizza.png>
+            <h3>Pizza</h3>
+            <p>₹200</p>
+            <button onclick="addToCart(200)">Add to Cart</button>
+        </div>
+<div class="menu">
+        <div class="item">
+            <img src=GulabJamun.png>
+            <h3>Gulab Jamun</h3>
+            <p>₹50</p>
+            <button onclick="addToCart(50)">Add to Cart</button>
+        </div>
+<div class="menu">
+        <div class="item">
+            <img src=Noddels.png>
+            <h3>Noddels</h3>
+            <p>₹200</p>
+            <button onclick="addToCart(200)">Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src= Burger.png>
+            <h3>Burger</h3>
+            <p>₹120</p>
+            <button onclick="addToCart(120)">Add to Cart</button>
+        </div>
+
+        <div class="item">
+            <img src=pasta.png>
+            <h3>Pasta</h3>
+            <p>₹150</p>
+            <button onclick="addToCart(150)">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="cart">
+        <p>Total Items: <span id="items">0</span></p>
+        <p>Total Price: ₹<span id="total">0</span></p>
+        <button onclick="placeOrder()">Place Order</button>
+    </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section id="order">
+    <h1>🎉 Order Placed Successfully!</h1>
+    <p>Thank you for ordering.</p>
+    <button onclick="showSection('menu')">Back to Menu</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
